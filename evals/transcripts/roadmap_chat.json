@@ -1,0 +1,9 @@
+{
+  "name": "roadmap_chat",
+  "transcript": "Dana: For the mobile roadmap, I think we should push offline mode into next quarter.\n\nLee: I agree. Search and capture reliability are more urgent.\n\nDana: Can you write up the revised roadmap notes for leadership?\n\nLee: Yes, I can send a draft by Monday.\n\nDana: We still need to decide whether Android comes before team sharing.\n\nLee: I'll collect usage data from the beta group and bring it to planning.\n\nDana: Thanks. Let's make sure the daily digest concept is included.",
+  "expected": {
+    "min_tasks": 2,
+    "min_decisions": 1,
+    "min_open_questions": 1
+  }
+}

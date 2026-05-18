@@ -1,0 +1,9 @@
+{
+  "name": "support_handoff",
+  "transcript": "Alex: Quick support handoff. The Acme customer is still seeing duplicate invoice emails.\n\nJordan: I saw that ticket.\n\nAlex: Can you check whether the retry worker is sending the same notification twice?\n\nJordan: Yes, I will check the retry worker logs this afternoon.\n\nAlex: We decided not to disable all invoice notifications because billing still needs them active.\n\nJordan: Makes sense.\n\nAlex: If the worker is clean, we need to figure out whether Salesforce is triggering a second send.\n\nJordan: Got it. I will report back before end of day.",
+  "expected": {
+    "min_tasks": 2,
+    "min_decisions": 1,
+    "min_open_questions": 1
+  }
+}

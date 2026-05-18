@@ -1,0 +1,9 @@
+{
+  "name": "design_review",
+  "transcript": "Priya: Can we walk through the onboarding redesign?\n\nSam: Sure.\n\nPriya: The first decision is that we should remove the optional profile step from the first-run flow. It is creating too much drop-off.\n\nSam: Agreed, we can move it into settings.\n\nPriya: Can you update the prototype and send it to UX research by Wednesday?\n\nSam: Yes, I will update the prototype tomorrow and send it by Wednesday.\n\nPriya: Also, I am not sure whether we should keep the team invite prompt before or after the dashboard. Let's test both.\n\nSam: I can draft two variants for the invite prompt.\n\nPriya: Great. Let's review the test plan Friday morning.",
+  "expected": {
+    "min_tasks": 2,
+    "min_decisions": 1,
+    "min_open_questions": 1
+  }
+}

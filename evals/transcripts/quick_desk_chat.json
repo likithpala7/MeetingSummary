@@ -1,0 +1,9 @@
+{
+  "name": "quick_desk_chat",
+  "transcript": "Morgan: Do you have a second?\n\nTaylor: Yeah.\n\nMorgan: The nightly job failed again. Can you look at the S3 permission errors?\n\nTaylor: I'll check the IAM policy and the last deployment.\n\nMorgan: We decided to keep the batch window at 2 AM for now.\n\nTaylor: Okay.\n\nMorgan: If this keeps happening, we may need a better alerting path.\n\nTaylor: I'll add notes after I investigate.",
+  "expected": {
+    "min_tasks": 1,
+    "min_decisions": 1,
+    "min_open_questions": 1
+  }
+}

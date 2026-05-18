@@ -1,0 +1,9 @@
+{
+  "name": "fraud_rollout",
+  "transcript": "Manager: Hey, got a few minutes to talk about the fraud scoring rollout?\n\nEngineer: Yeah, absolutely.\n\nManager: We've been seeing some elevated latency during peak transaction windows, especially around 9 AM and 5 PM. I want us to investigate whether the Kafka consumer lag is contributing to slower scoring responses.\n\nEngineer: Got it. I can pull Grafana metrics and compare consumer lag against API latency.\n\nManager: Perfect. Also, Sarah from infrastructure mentioned that one of the Kubernetes nodes had memory pressure warnings earlier this week. Can you check whether the fraud scoring pods were getting throttled?\n\nEngineer: Yeah, I'll look into pod throttling and resource utilization.\n\nManager: Another thing, we should probably move the booster validation process off the synchronous request path. Right now model refreshes temporarily impact request latency.\n\nEngineer: So you're thinking async validation jobs?\n\nManager: Exactly. Maybe queue-based validation with status polling. Let's discuss design options by Thursday.\n\nEngineer: Sounds good.\n\nManager: Oh, and can you send me a summary of the current PCI migration status before tomorrow morning? Leadership is asking for an update.\n\nEngineer: Yep, I'll send that over tonight.\n\nManager: Last thing, we may need a rollback strategy if the new scoring model underperforms in production. Think about feature flags or shadow traffic.\n\nEngineer: Okay. I'll put together some options.\n\nManager: Awesome. Thanks.",
+  "expected": {
+    "min_tasks": 4,
+    "min_decisions": 1,
+    "min_open_questions": 1
+  }
+}
